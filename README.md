@@ -52,10 +52,10 @@ Once this repository is published to GitHub, install the skill into your project
 
 ```bash
 # Project-local install
-npx skills add <your-github-username>/<your-repo-name>
+npx skills add maqbulansari/meeting-notes-handoff
 
 # Global install (available across all projects)
-npx skills add <your-github-username>/<your-repo-name> --global
+npx skills add maqbulansari/meeting-notes-handoff --global
 ```
 
 ### Option 2: Manual Install (Claude Code, Cursor, Codex, Antigravity)
